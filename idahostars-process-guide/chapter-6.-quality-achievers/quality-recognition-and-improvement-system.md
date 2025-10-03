@@ -1,0 +1,3 @@
+# Quality Recognition and Improvement System
+
+The acronym QRIS stands for Quality Recognition and Improvement System, a blend of quality improvement coaching for early childhood teachers and a system of quality rating for early childhood programs. In addition to quality improvement and quality rating, QRIS typically include monetary support or incentives to programs. They identify a set of factors that indicate a quality early childhood setting (health and safety practices, teacher qualifications, adult child interactions, groups sizes and ratios, etc.). Programs work toward those quality indicators and are rated on whether they have the indicators in practice or not.
